@@ -42,3 +42,7 @@ console.log(result2 === 15 ? "success" : "failure");
 
 worker.terminate();
 ```
+
+## Limitations
+
+You cannot transfer [Transferable objects](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers#passing_data_by_transferring_ownership_transferable_objects) with this API.
